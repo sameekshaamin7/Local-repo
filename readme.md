@@ -1,1 +1,1 @@
-this is my first local reporsitory created
+this is my first local repository created
